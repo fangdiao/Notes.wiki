@@ -52,3 +52,5 @@ css:`.box{overflow:hidden;resize:vertical;}
 4.图片浮动，相邻元素设置margin以图片浮动方向为准，margin值需加上图片大小。
 
 5.内联特性导致margin无效，
+##控制margin重叠
+margin-collapse:collapse(默认重叠)/discard（取消）/separate(分隔)；
