@@ -44,7 +44,11 @@ css:`.box{overflow:hidden;resize:vertical;}
 .box1{float:left;margin-bottom:-1000px;padding-bottom:1000px;}`
 ##margin无效情形解析
 1.内联水平元素(非替换元素，如<img>)垂直margin无效
+
 2.`dispaly:table-cell;`/`display:table-row;`等声明的元素margin无效。
+
 3.绝对定位的元素在非定位方向margin"无效",因为绝对定位元素脱离文档流，所以在非定位方向设置margin不会造成影响。
+
 4.图片浮动，相邻元素设置margin以图片浮动方向为准，margin值需加上图片大小。
+
 5.内联特性导致margin无效，
