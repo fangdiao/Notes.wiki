@@ -1,0 +1,11 @@
+#深入理解relative
+####relative和absolute的相煎关系
+relative限制absoluete
+1.限制其top/bottom/left/right定位
+2.限制z-index层级
+3.限制overflow下的属性
+####层叠z-index
+relative元素会提高层叠等级，在设置了z-index具体数值后会限制内部元素的层级（即使内部元素层叠等级高于父元素，也无效）。但是在父元素设置了`z-index:auto;`后则没有限制
+####relative最小影响原则
+1.尽量少使用relative：absolute定位不依赖relative
+2.relative最小化：将其放在一个空div里面
