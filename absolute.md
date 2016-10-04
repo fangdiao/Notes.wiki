@@ -9,4 +9,19 @@
 设置定位祖先元素易出现布局出错，后期调试困难。最好设置无依赖绝对定位，用margin实现相对定位
 ####absolute解决文字溢出
 对元素设置absolute，其容器被破坏，无大小，溢出部分也会正常显示
+####定位方向对立
+出现对立的定位方向，元素会被拉伸，若元素设置了宽度，则不被拉伸
+当尺寸限制（设置宽度），拉伸（定位方向对立），`margin：auto;`同时出现时，会有绝对定位元素的绝对居中效果
+####absolute与整体布局
+1.body降级，子元素升级
+`.page{position:absolute;top:0;bottom:0;left:0;right:0;}`
 
+`html,body{height:100%;}`
+2.各模块-头尾，侧边栏各居其位
+`header,footer{position:absolute;left:0;right:0;}`
+
+`header{height:;top:0;}`
+
+`footer{height:;bottom:0;}`
+3.内容区域想象成body;
+`.content{position:absolute;top:;bottom:;left:;right:;overflow:auto;(内容多有滚动条)}
