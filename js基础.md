@@ -40,3 +40,39 @@ window.open([URL], [窗口名称], [参数字符串])
 ####关闭窗口
 用法：`window.close();`关闭本窗口。`<窗口对象>.close();`关闭指定窗口。
 
+####认识DOM
+将HTML代码分解为DOM节点层次图:
+
+![](http://images-10067452.cos.myqcloud.com/github-fangdiao/%5B04_%28%25%7D4%7B5BPL%7BZQ%5DJ%24%60RCO.png)
+
+HTML文档可以说由节点构成的集合，三种常见的DOM节点:
+
+1. 元素节点：上图中html、body、p等都是元素节点，即标签。
+
+2. 文本节点:向用户展示的内容，如li中的JavaScript、DOM、CSS等文本。
+
+3. 属性节点:元素属性，如a标签的链接属性href="http://www.imooc.com"。
+
+####通过id获取元素
+ ` =document.getElementById(“id”)`
+####innerHTML属性
+innerHTML属性用于获取或替换 HTML 元素的内容 
+####改变HTML样式
+`Object.style.property=new style;`
+
+注意:Object是获取的元素对象，如通过document.getElementById("id")获取的元素。
+
+代码示例
+
+![](http://images-10067452.cos.myqcloud.com/github-fangdiao/V%28M6MXWMVU%7BVDTF%296RVYG6A.png)
+
+####显示和隐藏（display属性）
+none:隐藏，block:显示
+
+####控制类名（className 属性）
+作用：获取和改变类名。为网页的某个元素指定一个类名，来改变其外观
+
+看下面代码，获得 <p> 元素的 class 属性和改变className
+
+![](http://images-10067452.cos.myqcloud.com/github-fangdiao/55GWV%5DGBTEM~6CZ%246P_~ASW.png)
+
